@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.Author-Interface {
+    background-color: white;
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.Author-Picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Role {
+    color: gray;
+    font-size: 14px;
+}
+
+.bio {
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.Social-Links {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Social-Links a {
+    text-decoration: none;
+    color: #0077b6;
+    font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+    .author-card {
+        width: 90%;
+    }
+}
